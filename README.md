@@ -36,8 +36,8 @@ An interactive Power BI dashboard developed to analyze Blinkit sales and deliver
 ---
 
 ## 📷 Dashboard Preview
+<img width="1326" height="742" alt="Screenshot 2026-07-20 152958" src="https://github.com/user-attachments/assets/927c5438-6ce9-4f43-9cfe-a07254edab52" />
 
-*(We'll add the dashboard image here.)*
 
 ---
 
